@@ -1,0 +1,5 @@
+database:
+	dsn: 'pgsql:host=viagem-app-postgres-1;dbname=viagem'
+	user: 'viagem'
+	password: 'viagem'
+

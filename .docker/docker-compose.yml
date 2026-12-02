@@ -1,0 +1,32 @@
+name: "viagem-app"
+
+services:
+  app:
+    build: build/php
+    volumes:
+      - ../:/var/www/html
+    ports:
+      - "80:80"
+    env_file:
+      - .env
+    networks:
+      - network
+
+  postgres:
+    image: postgis/postgis:19-3.7
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    ports:
+      - "5432:5432"
+    env_file:
+      - .env
+    networks:
+      - network
+
+networks:
+  network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+    driver: local
