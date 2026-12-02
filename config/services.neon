@@ -1,5 +1,6 @@
 services:
 	- App\Core\RouterFactory::createRouter
+	- Symfony\Component\HttpClient\HttpClient::create()
 
 
 search:
