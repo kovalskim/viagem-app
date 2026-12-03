@@ -1,4 +1,4 @@
-FROM php:8.5.12-apache
+FROM php:8.4.28-apache
 
 RUN a2enmod rewrite && a2enmod headers
 
@@ -12,5 +12,7 @@ RUN apt-get update -y && apt-get install -y
 RUN apt-get install -y git zip
 
 RUN apt-get install -y libpq-dev && docker-php-ext-install pdo_pgsql
+
+RUN apt-get install -y libzip-dev && docker-php-ext-install zip
 
 COPY --from=composer /usr/bin/composer /usr/bin/composer
