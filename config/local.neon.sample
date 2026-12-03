@@ -1,3 +1,8 @@
+parameters:
+	mapy:
+		apiKey: your-mapy-com-api-key
+
+
 nextras.dbal:
 	driver: pdo_pgsql
 	host: viagem-app-postgres-1

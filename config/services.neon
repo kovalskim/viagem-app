@@ -1,6 +1,11 @@
 services:
 	- App\Core\RouterFactory::createRouter
 	- Symfony\Component\HttpClient\HttpClient::create()
+	- App\Core\Cuzk\CpxWfsClient
+	- App\Core\Cuzk\CuzkCodelistClient
+	- App\Tasks\SyncCadastralParcelsTask
+	- App\Tasks\SyncCuzkCodelistsTask
+	- App\Presentation\Home\HomePresenter(%mapy.apiKey%)
 
 
 search:

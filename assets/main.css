@@ -1,0 +1,91 @@
+html, body {
+	margin: 0;
+	height: 100%;
+}
+
+#map {
+	position: absolute;
+	inset: 0;
+}
+
+.modal {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.4);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 10;
+}
+
+.modal[hidden] {
+	display: none;
+}
+
+.modal-content {
+	position: relative;
+	background: #fff;
+	border-radius: 4px;
+	padding: 1.5rem 2rem;
+	min-width: 16rem;
+	max-width: 24rem;
+	width: calc(100% - 2rem);
+	box-sizing: border-box;
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+	font-family: sans-serif;
+}
+
+.modal-content h2 {
+	margin: 0;
+}
+
+.modal-subtitle {
+	margin: 0.25rem 0 1.25rem;
+	color: #666;
+	font-size: 0.9rem;
+}
+
+.modal-grid {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	column-gap: 1.5rem;
+	row-gap: 0.4rem;
+	margin: 0;
+}
+
+.modal-grid dt {
+	font-weight: bold;
+	color: #444;
+}
+
+.modal-grid dd {
+	margin: 0;
+	text-align: right;
+}
+
+.modal-meta {
+	margin-top: 1.25rem;
+	padding-top: 0.75rem;
+	border-top: 1px solid #e0e0e0;
+	font-size: 0.8rem;
+}
+
+.modal-meta dt {
+	font-weight: normal;
+	color: #999;
+}
+
+.modal-meta dd {
+	color: #999;
+}
+
+.modal-close {
+	position: absolute;
+	top: 0.5rem;
+	right: 0.75rem;
+	border: none;
+	background: none;
+	font-size: 1.5rem;
+	line-height: 1;
+	cursor: pointer;
+}

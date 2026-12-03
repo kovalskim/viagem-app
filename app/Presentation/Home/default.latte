@@ -1,2 +1,26 @@
 {block content}
-Hello, World!
+<div id="map" data-api-key="{$mapyApiKey}"></div>
+
+<div id="parcel-modal" class="modal" hidden>
+	<div class="modal-content">
+		<button type="button" class="modal-close" aria-label="Zavřít">&times;</button>
+		<h2 id="parcel-modal-label"></h2>
+		<p class="modal-subtitle" id="parcel-modal-location"></p>
+
+		<dl class="modal-grid">
+			<dt>Druh pozemku</dt>
+			<dd id="parcel-modal-land-type"></dd>
+			<dt>Způsob využití</dt>
+			<dd id="parcel-modal-land-use"></dd>
+			<dt>Výměra</dt>
+			<dd id="parcel-modal-area"></dd>
+		</dl>
+
+		<dl class="modal-grid modal-meta">
+			<dt>Poslední změna v katastru</dt>
+			<dd id="parcel-modal-registry-updated-at"></dd>
+			<dt>Synchronizováno</dt>
+			<dd id="parcel-modal-synchronized-at"></dd>
+		</dl>
+	</div>
+</div>
