@@ -20,7 +20,9 @@
 		"nette/utils": "^4.0",
 		"latte/latte": "^3.1",
 		"tracy/tracy": "^2.10",
-		"symfony/http-client": "^8.2"
+		"symfony/http-client": "^8.2",
+		"brick/geo": "^0.13.1",
+		"nextras/orm": "^5.0"
 	},
 	"require-dev": {
 		"nette/tester": "^2.5",

@@ -1,5 +1,9 @@
-database:
-	dsn: 'pgsql:host=viagem-app-postgres-1;dbname=viagem'
-	user: 'viagem'
-	password: 'viagem'
+nextras.dbal:
+	driver: pdo_pgsql
+	host: viagem-app-postgres-1
+	port: 5432
+	username: viagem
+	password: viagem
+	database: viagem
+	sqlProcessorFactory: App\Model\GeometrySqlProcessorFactory()
 

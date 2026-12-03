@@ -3,6 +3,15 @@
 parameters:
 
 
+extensions:
+	nextras.dbal: Nextras\Dbal\Bridges\NetteDI\DbalExtension
+	nextras.orm: Nextras\Orm\Bridges\NetteDI\OrmExtension
+
+
+nextras.orm:
+	model: App\Model\Orm
+
+
 application:
 	errorPresenter:
 		4xx: Error:Error4xx
