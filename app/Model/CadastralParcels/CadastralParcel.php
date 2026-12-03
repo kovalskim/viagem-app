@@ -21,6 +21,7 @@ use Nextras\Orm\Entity\Entity;
  * @property ?string $landUse
  * @property Polygon $geometry {wrapper GeometryWrapper}
  * @property string $inspireId
+ * @property DateTimeImmutable $registryUpdatedAt
  * @property DateTimeImmutable $synchronizedAt {default now}
  */
 final class CadastralParcel extends Entity
