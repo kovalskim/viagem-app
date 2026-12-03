@@ -4,3 +4,4 @@ vendor
 /config/local.neon
 /.docker/.env
 /log/*
+node_modules
